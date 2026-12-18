@@ -1,0 +1,2 @@
+arch,accuracy,macro_precision,macro_recall_sensitivity,macro_f1,macro_specificity,weighted_precision,weighted_recall_sensitivity,weighted_f1,roc_auc_ovr_macro,total_params,checkpoint_size_mb,inference_latency_ms_per_image,num_test_samples
+efficientnetb0,0.8571428571428571,0.8571428571428571,0.8571428571428571,0.8430141287284144,0.9761904761904763,0.8571428571428571,0.8571428571428571,0.8430141287284144,0.9771428571428571,4058538,39.6938,82.8965,35

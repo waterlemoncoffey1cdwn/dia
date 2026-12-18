@@ -1,0 +1,11 @@
+tensorflow
+opencv-python
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+imagehash
+pillow
+streamlit
+pytest

@@ -1,0 +1,5 @@
+2026-12-17 23:30:46 | INFO | Scanning raw datasets in C:\dia\data\raw (read-only)
+2026-12-17 23:30:46 | INFO | Discovered 0 candidate images
+2026-12-17 23:30:46 | INFO | DR+DME overlap exclusions logged: 0 (C:\dia\outputs\logs\dr_dme_overlap_excluded.csv)
+2026-12-17 23:30:46 | INFO | Saved manifests (total=0, train=0, val=0, test=0, dropped_dups=0) to C:\dia\data\manifests
+2026-12-17 23:30:46 | INFO | Saved dataset summary to C:\dia\outputs\logs\dataset_summary.csv
